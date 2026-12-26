@@ -1,0 +1,5 @@
+[
+  { "goal": "Let people ask questions about their own PDF documents and get answers grounded in the document's content.", "steps": ["Upload PDF", "Extract text", "Create embeddings", "Vector search", "Answer with Groq API"], "note": "A simplified view of the RAG pipeline." },
+  { "goal": "Give job seekers structured feedback on how well a resume fits a target role.", "steps": ["Upload resume", "Choose target role", "Express API", "Gemini analysis", "Structured feedback"] },
+  { "goal": "Support early PCOS screening and awareness using machine learning and image-based analysis.", "steps": ["Upload image", "ML analysis", "Preliminary result", "Awareness information"], "note": "This is a screening and awareness tool, not a medical diagnosis. Please consult a doctor." }
+]
