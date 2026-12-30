@@ -22,7 +22,7 @@ export default function Nav() {
           </a>
         ))}
       </nav>
-      <span className="nav-side r">Portfolio ’26</span>
+     
     </header>
   )
 }
