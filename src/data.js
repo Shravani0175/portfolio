@@ -1,7 +1,7 @@
 export const links = {
   github: 'https://github.com/Shravani0175',
   behance: 'https://www.behance.net/shravaniidandane',
-  linkedin: 'https://www.linkedin.com/', // TODO: replace with your LinkedIn profile URL
+  linkedin: 'https://www.linkedin.com/in/shravani-dandane-745880376/', // TODO: replace with your LinkedIn profile URL
   email: 'shravanidandane@gmail.com',
 }
 export const skills = [
